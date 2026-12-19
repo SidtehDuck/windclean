@@ -1,0 +1,26 @@
+# data, experiments and environments stay local
+data/
+runs/
+downloads/
+.venv*/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+out/
+# banks: only the shipped ones are tracked
+models/banks/*
+!models/banks/scrambler400x/
+!models/banks/scrambler400x_offroad/
+models/tracker_v2.pt
+# personal / working notes and local launchers
+CLAUDE.md
+STATUS.md
+CC-Session-Logs/
+bin/
+docs/FACTS.md
+docs/ANINI_PAIRS.md
+docs/PLAN.md
+docs/audit_output.txt
+tools/after_train.sh
+tools/share_clips.sh

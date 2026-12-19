@@ -1,0 +1,153 @@
+{
+ "name": "scrambler400x_offroad",
+ "note": "Triumph Scrambler 400 X on red-dirt trail (Kailasagiri)",
+ "format": 2,
+ "sal_min": 0.6,
+ "gain": 2.0,
+ "recordings": [
+  {
+   "file": "000.flac",
+   "seconds": 21.2,
+   "peak": 0.524,
+   "terrain": 0.69
+  },
+  {
+   "file": "001.flac",
+   "seconds": 14.5,
+   "peak": 0.56,
+   "terrain": 1.0
+  },
+  {
+   "file": "002.flac",
+   "seconds": 148.6,
+   "peak": 0.586,
+   "terrain": 0.82
+  },
+  {
+   "file": "003.flac",
+   "seconds": 61.6,
+   "peak": 0.576,
+   "terrain": 0.69
+  },
+  {
+   "file": "004.flac",
+   "seconds": 30.7,
+   "peak": 0.557,
+   "terrain": 0.16
+  },
+  {
+   "file": "005.flac",
+   "seconds": 13.3,
+   "peak": 0.568,
+   "terrain": 0.17
+  },
+  {
+   "file": "006.flac",
+   "seconds": 11.4,
+   "peak": 0.497,
+   "terrain": 0.57
+  },
+  {
+   "file": "007.flac",
+   "seconds": 58.0,
+   "peak": 0.536,
+   "terrain": 0.66
+  },
+  {
+   "file": "008.flac",
+   "seconds": 18.1,
+   "peak": 0.509,
+   "terrain": 0.73
+  },
+  {
+   "file": "009.flac",
+   "seconds": 6.3,
+   "peak": 0.49,
+   "terrain": 0.76
+  },
+  {
+   "file": "010.flac",
+   "seconds": 14.3,
+   "peak": 0.541,
+   "terrain": 0.71
+  },
+  {
+   "file": "011.flac",
+   "seconds": 44.1,
+   "peak": 0.512,
+   "terrain": 0.22
+  },
+  {
+   "file": "012.flac",
+   "seconds": 12.9,
+   "peak": 0.549,
+   "terrain": 0.46
+  },
+  {
+   "file": "013.flac",
+   "seconds": 10.3,
+   "peak": 0.534,
+   "terrain": 0.48
+  },
+  {
+   "file": "014.flac",
+   "seconds": 17.9,
+   "peak": 0.555,
+   "terrain": 0.43
+  },
+  {
+   "file": "015.flac",
+   "seconds": 32.4,
+   "peak": 0.542,
+   "terrain": 0.03
+  },
+  {
+   "file": "016.flac",
+   "seconds": 7.6,
+   "peak": 0.536,
+   "terrain": 0.08
+  },
+  {
+   "file": "017.flac",
+   "seconds": 12.3,
+   "peak": 0.557,
+   "terrain": 0.63
+  },
+  {
+   "file": "018.flac",
+   "seconds": 49.0,
+   "peak": 0.553,
+   "terrain": 0.86
+  },
+  {
+   "file": "019.flac",
+   "seconds": 5.6,
+   "peak": 0.513,
+   "terrain": 0.5
+  },
+  {
+   "file": "020.flac",
+   "seconds": 81.1,
+   "peak": 0.579,
+   "terrain": 0.84
+  },
+  {
+   "file": "021.flac",
+   "seconds": 10.4,
+   "peak": 0.526,
+   "terrain": 1.0
+  },
+  {
+   "file": "022.flac",
+   "seconds": 59.5,
+   "peak": 0.557,
+   "terrain": 0.66
+  },
+  {
+   "file": "023.flac",
+   "seconds": 61.4,
+   "peak": 0.527,
+   "terrain": 0.34
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "windclean"
+version = "0.10.0"
+description = "Turn wind-wrecked GoPro motorcycle audio back into the sound of your bike"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["torch>=2.1", "numpy>=1.26", "scipy>=1.11", "soundfile>=0.12", "matplotlib>=3.8", "soxr>=0.3"]
+
+[project.scripts]
+windclean = "windclean.cli:main"
+avsync = "windclean.avsync:main"
+
+[tool.setuptools]
+packages = ["windclean"]
