@@ -27,7 +27,7 @@ import soundfile as sf
 
 from . import stitch
 from .ambience import OFFROAD_GAIN_DB, ambience, off_bed, wind_layer
-from .audio import SR, load_any, norm_gain
+from .audio import SR, ensure_ffmpeg, load_any, norm_gain
 from .banks import ROOT, bank_names, build_bank, load_bank
 from .gate import engine_state, gate_curve, imu_motion_db, roughness
 from .physics import evidence, offroad_target, rpm_prior
@@ -41,7 +41,8 @@ EXTS = {".mp4", ".mov", ".m4a", ".wav", ".flac", ".mp3"}
 def _inputs(paths):
     for p in map(Path, paths):
         if p.is_dir():
-            yield from sorted(q for q in p.rglob("*") if q.suffix.lower() in EXTS)
+            # skip windclean's own outputs, so re-running on a folder doesn't process them again
+            yield from sorted(q for q in p.rglob("*") if q.suffix.lower() in EXTS and not q.stem.endswith("_clean"))
         else:
             yield p
 
@@ -132,6 +133,7 @@ def main(argv=None):
                     "exhaust, dB re the jacket mic: default -12 road, -6 --offroad")
     ap.add_argument("--cpu", action="store_true")
     a = ap.parse_args(argv)
+    ensure_ffmpeg()
     if a.build_bank:
         build_bank(a.build_bank, list(_inputs(a.inputs)))
         return
@@ -153,11 +155,14 @@ def main(argv=None):
     a.bank = a.bank or ("scrambler400x_offroad" if a.offroad else "scrambler400x")
     bank = load_bank(a.bank)
     print(f"bank {a.bank}: {bank.minutes():.1f} min of rideable exhaust", flush=True)
+    failed = 0
     for p in files:
         try:
             process(p, bank, tracker, a.out, a.mux, a.mix, log=lambda s: print(s, flush=True), offroad=a.offroad, amb_db=a.ambience)
         except Exception as e:  # keep going through a folder
+            failed += 1
             print(f"{p.name}: FAILED ({e})", file=sys.stderr, flush=True)
+    return failed
 
 
 if __name__ == "__main__":

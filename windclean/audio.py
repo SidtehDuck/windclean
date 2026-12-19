@@ -1,10 +1,20 @@
 """Audio I/O shared by training, eval and the CLI."""
+import shutil
 import subprocess
 
 import numpy as np
 
 SR = 48000
 REF_DBFS = -20.0
+
+
+def ensure_ffmpeg():
+    """Use the system ffmpeg if there is one; otherwise fetch a static build once (static-ffmpeg) and put it on PATH."""
+    if shutil.which("ffmpeg") and shutil.which("ffprobe"):
+        return
+    print("ffmpeg not found: downloading a copy for windclean (once, ~80 MB)...", flush=True)
+    import static_ffmpeg
+    static_ffmpeg.add_paths()
 
 
 def load_any(path, sr=SR):
