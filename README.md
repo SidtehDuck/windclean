@@ -1,9 +1,3 @@
-
-
-https://github.com/user-attachments/assets/e1c044b9-6d72-425c-bcc2-da6533e6a1fb
-
-https://github.com/user-attachments/assets/24d27895-282a-47e1-9c79-d76041790e32
-
 # windclean
 
 **Turn wind-wrecked GoPro motorcycle audio back into the sound of your bike.**
@@ -37,12 +31,12 @@ https://github.com/user-attachments/assets/f07bf25d-6d82-415d-a122-6ae42c9a0017
 **Aprilia RS 457, Horsley Hills** (36 s): GoPro mic → windclean → the real clean mic (this stretch was kept out of
 windclean's recordings)
 
-[Watch](docs/demo/aprilia_rs457_horsley.mp4)
+https://github.com/user-attachments/assets/24d27895-282a-47e1-9c79-d76041790e32
 
 **Hero XPulse 210, broken tarmac, Kailasagiri** (36 s): GoPro mic → windclean → the real clean mic (this stretch was kept
 out of windclean's recordings)
 
-[Watch](docs/demo/xpulse210_kailasagiri.mp4)
+https://github.com/user-attachments/assets/e1c044b9-6d72-425c-bcc2-da6533e6a1fb
 
 ## What you need
 
