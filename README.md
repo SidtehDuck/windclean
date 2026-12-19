@@ -11,6 +11,8 @@ on your own computer, and your video quality is never touched.
 Each video plays the same stretch of road several times, once per audio track, with a label on screen.
 Turn the sound on.
 
+### Triumph Scrambler 400 X: what windclean is built for
+
 **Red-dirt trail, Kailasagiri** (36 s): GoPro mic → windclean → **the real clean mic** on the same ride, for comparison
 
 https://github.com/user-attachments/assets/f952f5af-7ddc-42b3-ad39-e2fe199d7081
@@ -19,9 +21,26 @@ https://github.com/user-attachments/assets/f952f5af-7ddc-42b3-ad39-e2fe199d7081
 
 https://github.com/user-attachments/assets/f07bf25d-6d82-415d-a122-6ae42c9a0017
 
-**Broken road, Kaza to Manali** (24 s): GoPro mic → windclean
+### Other bikes: add-ons
 
-https://github.com/user-attachments/assets/8a2096fa-4450-4b89-b9ba-6b92163d42c1
+> [!NOTE]
+> windclean was built and tuned for my Scrambler 400 X. The other bikes are add-ons, made from the few minutes of
+> clean recordings I happened to have, so they bend and join more and won't sound as good. For the best result,
+> [record your own bike](docs/GUIDE.md#make-it-sound-like-your-bike).
+
+**Aprilia RS 457, Horsley Hills** (36 s): GoPro mic → windclean → the real clean mic (this stretch was kept out of
+windclean's recordings)
+
+[Watch](docs/demo/aprilia_rs457_horsley.mp4)
+
+**Hero XPulse 210, broken tarmac, Kailasagiri** (36 s): GoPro mic → windclean → the real clean mic (this stretch was kept
+out of windclean's recordings)
+
+[Watch](docs/demo/xpulse210_kailasagiri.mp4)
+
+**Hero XPulse 200, mountain hairpins, Anini** (24 s): GoPro mic → windclean (built from 1.5 minutes of windy phone memos)
+
+[Watch](docs/demo/xpulse200_anini.mp4)
 
 ## What you need
 
@@ -55,10 +74,11 @@ Your results show up in a new **`windclean`** folder next to your videos:
 
 ## Good to know
 
-- **Pick the bike it should sound like.** It comes with recordings of five bikes: Triumph Scrambler 400 X (the best,
-  35 minutes, plus trail), Royal Enfield Himalayan 450, Aprilia RS 457, Hero XPulse 210 and Hero XPulse 200. The
-  launcher asks which one. The more minutes a bike has, the smoother the result. To get your own bike's sound, record a
-  few minutes of it with a phone in your jacket: see [Make it sound like your bike](docs/GUIDE.md#make-it-sound-like-your-bike).
+- **Pick the bike it should sound like.** windclean was built for the Triumph Scrambler 400 X (35 minutes of
+  recordings, plus trail). As add-ons it also comes with a Royal Enfield Himalayan 450, Aprilia RS 457, Hero XPulse 210
+  and Hero XPulse 200, from only a few minutes each, so expect more audible joins. The launcher asks which one.
+  **Recommended: bring your own bike.** Record a few minutes with a phone in your jacket: see
+  [Make it sound like your bike](docs/GUIDE.md#make-it-sound-like-your-bike).
 - **Road or off-road matters.** Trail riding is twitchy, bumpy and slow; highway riding is smooth and windy.
   windclean treats them differently, so pick the right one for each video.
 - **GoPro footage works best**, because windclean also reads the GoPro's motion sensor to tell when the engine is off.

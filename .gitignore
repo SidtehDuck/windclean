@@ -28,3 +28,4 @@ docs/PLAN.md
 docs/audit_output.txt
 tools/after_train.sh
 tools/share_clips.sh
+.claude/
