@@ -1,0 +1,177 @@
+{
+ "name": "xpulse200",
+ "note": "Hero XPulse 200: windy phone memos (Anini), only stretches with a clear engine",
+ "format": 2,
+ "sal_min": 1.0,
+ "gain": 2.0,
+ "recordings": [
+  {
+   "file": "000.flac",
+   "seconds": 18.9,
+   "peak": 0.434,
+   "terrain": 0.0
+  },
+  {
+   "file": "001.flac",
+   "seconds": 5.6,
+   "peak": 0.424,
+   "terrain": 0.0
+  },
+  {
+   "file": "002.flac",
+   "seconds": 5.3,
+   "peak": 0.435,
+   "terrain": 0.0
+  },
+  {
+   "file": "003.flac",
+   "seconds": 7.8,
+   "peak": 0.427,
+   "terrain": 0.0
+  },
+  {
+   "file": "004.flac",
+   "seconds": 3.5,
+   "peak": 0.429,
+   "terrain": 0.0
+  },
+  {
+   "file": "005.flac",
+   "seconds": 3.6,
+   "peak": 0.435,
+   "terrain": 0.0
+  },
+  {
+   "file": "006.flac",
+   "seconds": 20.8,
+   "peak": 0.435,
+   "terrain": 0.0
+  },
+  {
+   "file": "007.flac",
+   "seconds": 11.4,
+   "peak": 0.448,
+   "terrain": 0.0
+  },
+  {
+   "file": "008.flac",
+   "seconds": 7.3,
+   "peak": 0.434,
+   "terrain": 0.0
+  },
+  {
+   "file": "009.flac",
+   "seconds": 5.3,
+   "peak": 0.417,
+   "terrain": 0.0
+  },
+  {
+   "file": "010.flac",
+   "seconds": 5.1,
+   "peak": 0.426,
+   "terrain": 0.0
+  },
+  {
+   "file": "011.flac",
+   "seconds": 8.6,
+   "peak": 0.413,
+   "terrain": 0.0
+  },
+  {
+   "file": "012.flac",
+   "seconds": 10.9,
+   "peak": 0.442,
+   "terrain": 0.0
+  },
+  {
+   "file": "013.flac",
+   "seconds": 6.9,
+   "peak": 0.437,
+   "terrain": 0.0
+  },
+  {
+   "file": "014.flac",
+   "seconds": 8.0,
+   "peak": 0.438,
+   "terrain": 0.0
+  },
+  {
+   "file": "015.flac",
+   "seconds": 14.8,
+   "peak": 0.44,
+   "terrain": 0.0
+  },
+  {
+   "file": "016.flac",
+   "seconds": 4.5,
+   "peak": 0.405,
+   "terrain": 0.0
+  },
+  {
+   "file": "017.flac",
+   "seconds": 10.8,
+   "peak": 0.423,
+   "terrain": 0.0
+  },
+  {
+   "file": "018.flac",
+   "seconds": 12.8,
+   "peak": 0.419,
+   "terrain": 0.0
+  },
+  {
+   "file": "019.flac",
+   "seconds": 3.7,
+   "peak": 0.421,
+   "terrain": 0.0
+  },
+  {
+   "file": "020.flac",
+   "seconds": 4.6,
+   "peak": 0.48,
+   "terrain": 0.0
+  },
+  {
+   "file": "021.flac",
+   "seconds": 6.5,
+   "peak": 0.494,
+   "terrain": 0.0
+  },
+  {
+   "file": "022.flac",
+   "seconds": 4.5,
+   "peak": 0.518,
+   "terrain": 0.0
+  },
+  {
+   "file": "023.flac",
+   "seconds": 6.5,
+   "peak": 0.51,
+   "terrain": 0.0
+  },
+  {
+   "file": "024.flac",
+   "seconds": 4.6,
+   "peak": 0.521,
+   "terrain": 0.0
+  },
+  {
+   "file": "025.flac",
+   "seconds": 3.6,
+   "peak": 0.521,
+   "terrain": 0.0
+  },
+  {
+   "file": "026.flac",
+   "seconds": 3.9,
+   "peak": 0.51,
+   "terrain": 0.0
+  },
+  {
+   "file": "027.flac",
+   "seconds": 8.6,
+   "peak": 0.48,
+   "terrain": 0.0
+  }
+ ]
+}

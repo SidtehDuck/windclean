@@ -26,6 +26,26 @@ def _pick_files():
         return [s.strip("'\"")] if s else []
 
 
+BIKES = [("scrambler400x", "Triumph Scrambler 400 X (best: 35 min of recordings, plus trail)"),
+         ("himalayan450", "Royal Enfield Himalayan 450 (10 min)"),
+         ("aprilia_rs457", "Aprilia RS 457 (5 min)"),
+         ("xpulse210", "Hero XPulse 210 (3 min)"),
+         ("xpulse200", "Hero XPulse 200 (1.5 min, windy source)")]
+
+
+def _pick_bike():
+    """Shipped bikes first, then any bank the user built with --build-bank."""
+    from .banks import BANKS
+    shipped = {k for k, _ in BIKES} | {"scrambler400x_offroad"}
+    own = sorted(p.parent.name for p in BANKS.glob("*/bank.json") if p.parent.name not in shipped)
+    opts = [(k, d) for k, d in BIKES if (BANKS / k / "bank.json").exists()] + [(k, "your own recordings") for k in own]
+    print("\nWhich bike should it sound like?")
+    for i, (k, d) in enumerate(opts, 1):
+        print(f"  {i}. {d if k in shipped else k + ': ' + d}")
+    ans = input("Type a number, or just press Enter for 1: ").strip()
+    return opts[int(ans) - 1][0] if ans.isdigit() and 1 <= int(ans) <= len(opts) else opts[0][0]
+
+
 def _open_folder(p):
     try:
         if sys.platform == "win32":
@@ -47,15 +67,18 @@ def main():
     print("Videos:")
     for f in files:
         print(f"  {f.name}")
+    bank = _pick_bike()
     ans = input("\nIs this off-road / trail footage? Type y for yes, or just press Enter for road: ").strip().lower()
     offroad = ans.startswith("y")
+    if offroad and bank == "scrambler400x":
+        bank = "scrambler400x_offroad"  # the only bike with its own trail recordings
     out = (files[0] if files[0].is_dir() else files[0].parent) / "windclean"
     print(f"\nWorking ({'off-road' if offroad else 'road'} mode). This takes about half the video's length on a "
           f"typical laptop; leave this window open.\n", flush=True)
     from .cli import main as run
     failed = len(files)
     try:
-        failed = run([str(f) for f in files] + ["-o", str(out), "--mux"] + (["--offroad"] if offroad else []))
+        failed = run([str(f) for f in files] + ["-o", str(out), "--mux", "--bank", bank] + (["--offroad"] if offroad else []))
     except SystemExit as e:
         print(f"\nwindclean stopped: {e}")
     except Exception as e:

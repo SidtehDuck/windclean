@@ -1,0 +1,153 @@
+{
+ "name": "aprilia_rs457",
+ "note": "Aprilia RS 457 (parallel twin): one jacket-mic clip",
+ "format": 2,
+ "sal_min": 1.0,
+ "gain": 2.0,
+ "recordings": [
+  {
+   "file": "000.flac",
+   "seconds": 12.6,
+   "peak": 0.243,
+   "terrain": 0.2
+  },
+  {
+   "file": "001.flac",
+   "seconds": 15.7,
+   "peak": 0.247,
+   "terrain": 0.15
+  },
+  {
+   "file": "002.flac",
+   "seconds": 14.7,
+   "peak": 0.247,
+   "terrain": 0.3
+  },
+  {
+   "file": "003.flac",
+   "seconds": 28.0,
+   "peak": 0.246,
+   "terrain": 0.24
+  },
+  {
+   "file": "004.flac",
+   "seconds": 3.7,
+   "peak": 0.247,
+   "terrain": 0.22
+  },
+  {
+   "file": "005.flac",
+   "seconds": 37.2,
+   "peak": 0.247,
+   "terrain": 0.15
+  },
+  {
+   "file": "006.flac",
+   "seconds": 11.1,
+   "peak": 0.245,
+   "terrain": 0.35
+  },
+  {
+   "file": "007.flac",
+   "seconds": 9.6,
+   "peak": 0.24,
+   "terrain": 0.66
+  },
+  {
+   "file": "008.flac",
+   "seconds": 7.6,
+   "peak": 0.242,
+   "terrain": 0.82
+  },
+  {
+   "file": "009.flac",
+   "seconds": 53.9,
+   "peak": 0.244,
+   "terrain": 0.42
+  },
+  {
+   "file": "010.flac",
+   "seconds": 15.4,
+   "peak": 0.245,
+   "terrain": 0.38
+  },
+  {
+   "file": "011.flac",
+   "seconds": 3.5,
+   "peak": 0.245,
+   "terrain": 0.86
+  },
+  {
+   "file": "012.flac",
+   "seconds": 8.1,
+   "peak": 0.244,
+   "terrain": 0.08
+  },
+  {
+   "file": "013.flac",
+   "seconds": 18.8,
+   "peak": 0.248,
+   "terrain": 0.12
+  },
+  {
+   "file": "014.flac",
+   "seconds": 4.4,
+   "peak": 0.241,
+   "terrain": 0.72
+  },
+  {
+   "file": "015.flac",
+   "seconds": 13.4,
+   "peak": 0.244,
+   "terrain": 0.48
+  },
+  {
+   "file": "016.flac",
+   "seconds": 81.7,
+   "peak": 0.249,
+   "terrain": 0.38
+  },
+  {
+   "file": "017.flac",
+   "seconds": 4.1,
+   "peak": 0.242,
+   "terrain": 0.66
+  },
+  {
+   "file": "018.flac",
+   "seconds": 61.2,
+   "peak": 0.248,
+   "terrain": 0.65
+  },
+  {
+   "file": "019.flac",
+   "seconds": 3.5,
+   "peak": 0.242,
+   "terrain": 1.0
+  },
+  {
+   "file": "020.flac",
+   "seconds": 4.6,
+   "peak": 0.246,
+   "terrain": 0.41
+  },
+  {
+   "file": "021.flac",
+   "seconds": 23.1,
+   "peak": 0.248,
+   "terrain": 0.33
+  },
+  {
+   "file": "022.flac",
+   "seconds": 17.4,
+   "peak": 0.243,
+   "terrain": 0.27
+  },
+  {
+   "file": "023.flac",
+   "seconds": 39.9,
+   "peak": 0.247,
+   "terrain": 0.35
+  }
+ ]
+}

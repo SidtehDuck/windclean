@@ -1,0 +1,63 @@
+{
+ "name": "xpulse210",
+ "note": "Hero XPulse 210 on broken tarmac (Kailasagiri), clean sections tone-matched",
+ "format": 2,
+ "sal_min": 1.0,
+ "gain": 2.0,
+ "recordings": [
+  {
+   "file": "000.flac",
+   "seconds": 16.5,
+   "peak": 0.59,
+   "terrain": 0.73
+  },
+  {
+   "file": "001.flac",
+   "seconds": 16.2,
+   "peak": 0.483,
+   "terrain": 0.52
+  },
+  {
+   "file": "002.flac",
+   "seconds": 23.8,
+   "peak": 0.507,
+   "terrain": 0.93
+  },
+  {
+   "file": "003.flac",
+   "seconds": 29.9,
+   "peak": 0.565,
+   "terrain": 0.36
+  },
+  {
+   "file": "004.flac",
+   "seconds": 13.6,
+   "peak": 0.558,
+   "terrain": 0.28
+  },
+  {
+   "file": "005.flac",
+   "seconds": 11.9,
+   "peak": 0.548,
+   "terrain": 0.22
+  },
+  {
+   "file": "006.flac",
+   "seconds": 23.6,
+   "peak": 0.562,
+   "terrain": 0.26
+  },
+  {
+   "file": "007.flac",
+   "seconds": 10.3,
+   "peak": 0.554,
+   "terrain": 0.0
+  },
+  {
+   "file": "008.flac",
+   "seconds": 67.5,
+   "peak": 0.563,
+   "terrain": 0.01
+  }
+ ]
+}

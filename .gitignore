@@ -12,6 +12,10 @@ out/
 models/banks/*
 !models/banks/scrambler400x/
 !models/banks/scrambler400x_offroad/
+!models/banks/himalayan450/
+!models/banks/aprilia_rs457/
+!models/banks/xpulse210/
+!models/banks/xpulse200/
 models/tracker_v2.pt
 # personal / working notes and local launchers
 CLAUDE.md

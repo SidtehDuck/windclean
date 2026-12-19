@@ -1,0 +1,249 @@
+{
+ "name": "himalayan450",
+ "note": "Royal Enfield Himalayan 450: phone-in-jacket ride, clean sections tone-matched (source slightly muffled)",
+ "format": 2,
+ "sal_min": 1.0,
+ "gain": 2.0,
+ "recordings": [
+  {
+   "file": "000.flac",
+   "seconds": 111.5,
+   "peak": 0.41,
+   "terrain": 0.0
+  },
+  {
+   "file": "001.flac",
+   "seconds": 8.7,
+   "peak": 0.4,
+   "terrain": 0.0
+  },
+  {
+   "file": "002.flac",
+   "seconds": 19.7,
+   "peak": 0.372,
+   "terrain": 0.0
+  },
+  {
+   "file": "003.flac",
+   "seconds": 6.9,
+   "peak": 0.383,
+   "terrain": 0.0
+  },
+  {
+   "file": "004.flac",
+   "seconds": 4.4,
+   "peak": 0.425,
+   "terrain": 0.08
+  },
+  {
+   "file": "005.flac",
+   "seconds": 35.0,
+   "peak": 0.368,
+   "terrain": 0.0
+  },
+  {
+   "file": "006.flac",
+   "seconds": 11.0,
+   "peak": 0.339,
+   "terrain": 0.0
+  },
+  {
+   "file": "007.flac",
+   "seconds": 5.0,
+   "peak": 0.313,
+   "terrain": 0.0
+  },
+  {
+   "file": "008.flac",
+   "seconds": 63.3,
+   "peak": 0.463,
+   "terrain": 0.0
+  },
+  {
+   "file": "009.flac",
+   "seconds": 8.3,
+   "peak": 0.425,
+   "terrain": 0.0
+  },
+  {
+   "file": "010.flac",
+   "seconds": 8.6,
+   "peak": 0.314,
+   "terrain": 0.0
+  },
+  {
+   "file": "011.flac",
+   "seconds": 15.5,
+   "peak": 0.475,
+   "terrain": 0.0
+  },
+  {
+   "file": "012.flac",
+   "seconds": 5.9,
+   "peak": 0.337,
+   "terrain": 0.0
+  },
+  {
+   "file": "013.flac",
+   "seconds": 6.4,
+   "peak": 0.377,
+   "terrain": 0.0
+  },
+  {
+   "file": "014.flac",
+   "seconds": 45.5,
+   "peak": 0.399,
+   "terrain": 0.0
+  },
+  {
+   "file": "015.flac",
+   "seconds": 17.2,
+   "peak": 0.336,
+   "terrain": 0.0
+  },
+  {
+   "file": "016.flac",
+   "seconds": 7.2,
+   "peak": 0.311,
+   "terrain": 0.0
+  },
+  {
+   "file": "017.flac",
+   "seconds": 3.7,
+   "peak": 0.407,
+   "terrain": 0.0
+  },
+  {
+   "file": "018.flac",
+   "seconds": 32.1,
+   "peak": 0.426,
+   "terrain": 0.0
+  },
+  {
+   "file": "019.flac",
+   "seconds": 13.6,
+   "peak": 0.328,
+   "terrain": 0.0
+  },
+  {
+   "file": "020.flac",
+   "seconds": 7.4,
+   "peak": 0.334,
+   "terrain": 0.0
+  },
+  {
+   "file": "021.flac",
+   "seconds": 6.7,
+   "peak": 0.295,
+   "terrain": 0.0
+  },
+  {
+   "file": "022.flac",
+   "seconds": 9.0,
+   "peak": 0.38,
+   "terrain": 0.0
+  },
+  {
+   "file": "023.flac",
+   "seconds": 23.9,
+   "peak": 0.407,
+   "terrain": 0.0
+  },
+  {
+   "file": "024.flac",
+   "seconds": 24.2,
+   "peak": 0.393,
+   "terrain": 0.0
+  },
+  {
+   "file": "025.flac",
+   "seconds": 45.5,
+   "peak": 0.389,
+   "terrain": 0.0
+  },
+  {
+   "file": "026.flac",
+   "seconds": 27.8,
+   "peak": 0.362,
+   "terrain": 0.0
+  },
+  {
+   "file": "027.flac",
+   "seconds": 6.2,
+   "peak": 0.402,
+   "terrain": 0.0
+  },
+  {
+   "file": "028.flac",
+   "seconds": 9.5,
+   "peak": 0.305,
+   "terrain": 0.0
+  },
+  {
+   "file": "029.flac",
+   "seconds": 43.3,
+   "peak": 0.405,
+   "terrain": 0.0
+  },
+  {
+   "file": "030.flac",
+   "seconds": 30.4,
+   "peak": 0.353,
+   "terrain": 0.0
+  },
+  {
+   "file": "031.flac",
+   "seconds": 68.0,
+   "peak": 0.446,
+   "terrain": 0.0
+  },
+  {
+   "file": "032.flac",
+   "seconds": 12.7,
+   "peak": 0.392,
+   "terrain": 0.0
+  },
+  {
+   "file": "033.flac",
+   "seconds": 26.1,
+   "peak": 0.431,
+   "terrain": 0.0
+  },
+  {
+   "file": "034.flac",
+   "seconds": 50.3,
+   "peak": 0.402,
+   "terrain": 0.0
+  },
+  {
+   "file": "035.flac",
+   "seconds": 6.5,
+   "peak": 0.441,
+   "terrain": 0.0
+  },
+  {
+   "file": "036.flac",
+   "seconds": 29.8,
+   "peak": 0.451,
+   "terrain": 0.0
+  },
+  {
+   "file": "037.flac",
+   "seconds": 4.8,
+   "peak": 0.371,
+   "terrain": 0.0
+  },
+  {
+   "file": "038.flac",
+   "seconds": 5.5,
+   "peak": 0.408,
+   "terrain": 0.0
+  },
+  {
+   "file": "039.flac",
+   "seconds": 5.2,
+   "peak": 0.336,
+   "terrain": 0.0
+  }
+ ]
+}

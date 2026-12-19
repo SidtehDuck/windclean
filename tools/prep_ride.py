@@ -52,10 +52,10 @@ def eq_curve(P_own, P_tgt):
 
 
 def apply_eq(x, g_db):
-    _, _, S = signal.stft(x, SR, nperseg=N, noverlap=N - HOP)
-    S *= (10 ** (g_db / 20))[:, None]
-    _, y = signal.istft(S, SR, nperseg=N, noverlap=N - HOP)
-    return y[: len(x)].astype(np.float32)
+    # linear-phase FIR from the EQ curve, applied by overlap-add: a whole-ride STFT needed ~5 GB of RAM
+    h = np.fft.fftshift(np.fft.irfft(10 ** (g_db / 20), N)) * np.hanning(N)
+    y = signal.oaconvolve(x.astype(np.float64), h)[N // 2 : N // 2 + len(x)]
+    return y.astype(np.float32)
 
 
 def main():

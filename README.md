@@ -46,8 +46,8 @@ https://github.com/user-attachments/assets/8a2096fa-4450-4b89-b9ba-6b92163d42c1
 Drag your ride videos onto **`windclean.bat`** (Windows) or **`windclean.app`** (Mac). Or double-click it and pick the
 videos. On Linux, run `./windclean.sh`.
 
-It asks one question: **off-road or road?** Type `y` for trail footage, or just press Enter for road. Then leave the
-window open; it takes about half the video's length.
+It asks two questions: **which bike** (press Enter for the Scrambler) and **off-road or road** (type `y` for trail
+footage, or press Enter for road). Then leave the window open; it takes about half the video's length.
 
 Your results show up in a new **`windclean`** folder next to your videos:
 - **`<name>_clean.mov`**: your video with the new sound. The picture is the original, bit for bit.
@@ -55,9 +55,10 @@ Your results show up in a new **`windclean`** folder next to your videos:
 
 ## Good to know
 
-- **It sounds like a Triumph Scrambler 400 X**, because those are the clean recordings that come with it. Other
-  single-cylinder bikes come out believable. To get your own bike's sound, record a few minutes of it with a phone in
-  your jacket: see [Make it sound like your bike](docs/GUIDE.md#make-it-sound-like-your-bike).
+- **Pick the bike it should sound like.** It comes with recordings of five bikes: Triumph Scrambler 400 X (the best,
+  35 minutes, plus trail), Royal Enfield Himalayan 450, Aprilia RS 457, Hero XPulse 210 and Hero XPulse 200. The
+  launcher asks which one. The more minutes a bike has, the smoother the result. To get your own bike's sound, record a
+  few minutes of it with a phone in your jacket: see [Make it sound like your bike](docs/GUIDE.md#make-it-sound-like-your-bike).
 - **Road or off-road matters.** Trail riding is twitchy, bumpy and slow; highway riding is smooth and windy.
   windclean treats them differently, so pick the right one for each video.
 - **GoPro footage works best**, because windclean also reads the GoPro's motion sensor to tell when the engine is off.

@@ -123,7 +123,7 @@ Put paths with spaces in quotes. On Windows you can drag a file from Explorer in
 | `--offroad` | Trail mode (see below). Use one mode per video. |
 | `--mix 0.2` | Blend 20 % of the original camera audio back in. |
 | `--ambience -9` | How loud the camera's own world (traffic, gravel, wind-cut) sits under the exhaust, in dB. Default −12 on road, −6 off-road. |
-| `--bank NAME` | Which bike's recordings to rebuild from (default `scrambler400x`). |
+| `--bank NAME` | Which bike's recordings to rebuild from: `scrambler400x` (default, 35 min; `scrambler400x_offroad` with `--offroad`), `himalayan450` (10 min), `aprilia_rs457` (5 min), `xpulse210` (3 min), `xpulse200` (1.5 min, windy source), or your own. |
 | `--cpu` | Don't use the GPU. |
 
 ### Road or off-road?
@@ -262,7 +262,8 @@ windclean/             the library and CLI: cli, banks, tracker, pitch, physics,
 tools/                 research scripts: source sync (GCC-PHAT + drift fit), pair building, GoPro IMU parser,
                        avsync, bank export, evals and calibrations
 models/tracker.pt      RPM tracker weights;  models/match_eq.npy  ambience EQ
-models/banks/          scrambler400x (road) and scrambler400x_offroad (trail): 35 + 11 min of clean exhaust
+models/banks/          clean exhaust recordings: scrambler400x (road, 35 min) + scrambler400x_offroad (trail, 11 min),
+                       himalayan450, aprilia_rs457, xpulse210, xpulse200
 docs/                  demo clips, the explainer PDF, the version history
 ```
 
