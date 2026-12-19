@@ -7,7 +7,7 @@ then  windclean ride.MP4 -o out/ --bank mybike
 Labels (engine pitch per 10 ms, pitch confidence, windiness) are computed once and saved next to the audio.
 
 Shipped banks (models/banks/, exported with tools/export_bank.py): scrambler400x (= sunset), scrambler400x_offroad
-(= sunset_offroad), himalayan450, aprilia_rs457 (= aprilia), xpulse210, xpulse200 (= xpulse).
+(= sunset_offroad), himalayan450, aprilia_rs457 (= aprilia), xpulse210.
 Built-in banks on Sid's machine (source data not distributed):
 sunset  = Triumph Scrambler 400 X (v10; shipped as scrambler400x): jacket mic highway ride (3 clips) + the clean sections of two 2026
           phone rides and the 2025 Kailasagiri ride (highway + trail), tone-matched to the jacket mic (tools/prep_ride.py).

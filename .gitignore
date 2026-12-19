@@ -15,7 +15,6 @@ models/banks/*
 !models/banks/himalayan450/
 !models/banks/aprilia_rs457/
 !models/banks/xpulse210/
-!models/banks/xpulse200/
 models/tracker_v2.pt
 # personal / working notes and local launchers
 CLAUDE.md

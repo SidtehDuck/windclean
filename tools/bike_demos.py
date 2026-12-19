@@ -2,7 +2,7 @@
 
 usage: bike_demos.py OUT_DIR [NAME [START_S]]   (one demo only, optionally from a chosen start)
 For bikes whose bank comes from the same ride (Aprilia, XPulse 210), the demo stretch +-10 s is taken out of the bank
-first, so windclean can't copy the real audio. XPulse 200's bank (Anini memos) wasn't recorded on the demo clip.
+first, so windclean can't copy the real audio.
 Each video is re-encoded to stay under GitHub's 10 MB attachment limit.
 """
 import subprocess
@@ -29,8 +29,6 @@ DEMOS = [  # name, bank source, clean pair (or None), video, search window (s), 
      "Aprilia RS 457"),
     ("xpulse210_kailasagiri", "xpulse210", "kailasagiri_GX010349", DRIVE / "GoPro Kailasagiri/GX010349.MP4", (0, 285),
      "Hero XPulse 210, broken tarmac"),
-    ("xpulse200_anini", "xpulse", None, DRIVE / "GoPro Anini/GX010455.MP4", (108, 108 + SEG),
-     "Hero XPulse 200, mountain hairpins"),
 ]
 
 

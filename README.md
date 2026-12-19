@@ -38,10 +38,6 @@ out of windclean's recordings)
 
 [Watch](docs/demo/xpulse210_kailasagiri.mp4)
 
-**Hero XPulse 200, mountain hairpins, Anini** (24 s): GoPro mic → windclean (built from 1.5 minutes of windy phone memos)
-
-[Watch](docs/demo/xpulse200_anini.mp4)
-
 ## What you need
 
 - A Windows 10/11 PC or a Mac (Linux works too)
@@ -75,8 +71,8 @@ Your results show up in a new **`windclean`** folder next to your videos:
 ## Good to know
 
 - **Pick the bike it should sound like.** windclean was built for the Triumph Scrambler 400 X (35 minutes of
-  recordings, plus trail). As add-ons it also comes with a Royal Enfield Himalayan 450, Aprilia RS 457, Hero XPulse 210
-  and Hero XPulse 200, from only a few minutes each, so expect more audible joins. The launcher asks which one.
+  recordings, plus trail). As add-ons it also comes with a Royal Enfield Himalayan 450, Aprilia RS 457 and Hero XPulse 210,
+  from only a few minutes each, so expect more audible joins. The launcher asks which one.
   **Recommended: bring your own bike.** Record a few minutes with a phone in your jacket: see
   [Make it sound like your bike](docs/GUIDE.md#make-it-sound-like-your-bike).
 - **Road or off-road matters.** Trail riding is twitchy, bumpy and slow; highway riding is smooth and windy.
@@ -94,10 +90,8 @@ Your results show up in a new **`windclean`** folder next to your videos:
   syncing a separately recorded audio file (avsync), troubleshooting, and how it works.
 - [How it got here, in pictures](docs/windclean_explained.pdf) (a 5-page PDF), and the
   [version history](docs/VERSIONS.md).
-- Audio-only samples: [Scrambler highway](docs/demo/scrambler_2_windclean.mp3)
-  ([GoPro](docs/demo/scrambler_1_gopro.mp3), [jacket mic](docs/demo/scrambler_3_jacket_mic.mp3)) and
-  [Hero XPulse 200 hairpins](docs/demo/xpulse_2_windclean.mp3) ([GoPro](docs/demo/xpulse_1_gopro.mp3)), from an
-  earlier version.
+- Audio-only samples from an earlier version: [Scrambler highway](docs/demo/scrambler_2_windclean.mp3)
+  ([GoPro](docs/demo/scrambler_1_gopro.mp3), [jacket mic](docs/demo/scrambler_3_jacket_mic.mp3)).
 
 ![GoPro vs windclean vs jacket mic](docs/demo/spectrogram.png)
 

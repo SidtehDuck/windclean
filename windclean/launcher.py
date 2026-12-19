@@ -29,8 +29,7 @@ def _pick_files():
 BIKES = [("scrambler400x", "Triumph Scrambler 400 X (best: 35 min of recordings, plus trail)"),
          ("himalayan450", "Royal Enfield Himalayan 450 (10 min)"),
          ("aprilia_rs457", "Aprilia RS 457 (5 min)"),
-         ("xpulse210", "Hero XPulse 210 (3 min)"),
-         ("xpulse200", "Hero XPulse 200 (1.5 min, windy source)")]
+         ("xpulse210", "Hero XPulse 210 (3 min)")]
 
 
 def _pick_bike():
