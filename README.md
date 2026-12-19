@@ -74,8 +74,9 @@ Your results show up in a new **`windclean`** folder next to your videos:
 
 ![GoPro vs windclean vs jacket mic](docs/demo/spectrogram.png)
 
-*Top: the GoPro (wind). Middle: windclean. Bottom: a mic inside the rider's jacket on the same ride. The curved lines
-are the engine's harmonics: windclean follows the real ride.*
+*12 seconds of trail riding, seen as sound. The bright horizontal lines are the engine's harmonics: they rise and fall
+with the revs. The GoPro buries them in noise. windclean rebuilds a clean stack that follows the real one, from
+recordings it was never given for this ride.*
 
 ## License
 
