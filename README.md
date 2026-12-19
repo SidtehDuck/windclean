@@ -9,25 +9,19 @@ on your own computer, and your video quality is never touched.
 ## Watch it
 
 Each video plays the same stretch of road several times, once per audio track, with a label on screen.
-Click a video, then **View raw** to play it with sound.
+Turn the sound on.
 
-| Video | What you hear |
-|---|---|
-| [Red-dirt trail, Kailasagiri](docs/demo/trail_kailasagiri.mp4
+**Red-dirt trail, Kailasagiri** (36 s): GoPro mic → windclean → **the real clean mic** on the same ride, for comparison
 
 https://github.com/user-attachments/assets/f952f5af-7ddc-42b3-ad39-e2fe199d7081
 
+**Highway, Kinnaur** (24 s): GoPro mic → windclean
+
 https://github.com/user-attachments/assets/f07bf25d-6d82-415d-a122-6ae42c9a0017
 
-
+**Broken road, Kaza to Manali** (24 s): GoPro mic → windclean
 
 https://github.com/user-attachments/assets/8a2096fa-4450-4b89-b9ba-6b92163d42c1
-
-
-
-) (36 s) | GoPro mic → windclean → **the real clean mic** on the same ride, for comparison |
-| [Highway, Kinnaur](docs/demo/highway_kinnaur.mp4) (24 s) | GoPro mic → windclean |
-| [Broken road, Kaza to Manali](docs/demo/offroad_spiti.mp4) (24 s) | GoPro mic → windclean |
 
 ## What you need
 
