@@ -7,7 +7,7 @@ install, all the options, building a bank for your own bike, avsync, troubleshoo
 
 | | Minimum | Recommended |
 |---|---|---|
-| OS | Windows 10, macOS 12, or Linux (64-bit) | Windows 11, macOS 14 on Apple Silicon |
+| OS | Windows 10 (x64), macOS 12, or Linux (64-bit) | Windows 11, macOS 14 on Apple Silicon |
 | Python | 3.10 | 3.12 (tested) |
 | RAM | 8 GB (clips up to ~10 min) | 16 GB (full 12-minute GoPro chapters) |
 | Disk | 2 GB free (Python packages + windclean) | plus room for your output files |
@@ -184,7 +184,7 @@ are flagged LOW CONFIDENCE. In tests, 30-second clips found their place in a 3-h
 | `windclean` not found | Activate the environment first (see **Use**). |
 | "running scripts is disabled" (Windows) | `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` |
 | "Windows protected your PC" on the installer | Click **More info**, then **Run anyway**. |
-| macOS: "cannot be opened because it is from an unidentified developer" | Right-click the file, choose **Open**, then **Open** again. |
+| macOS: "cannot be opened because it is from an unidentified developer" | **System Settings → Privacy & Security → Open Anyway**. On macOS 14 and older: right-click the file, **Open**, then **Open** again. |
 | The installer failed halfway | Run it again: it picks up where it stopped. |
 | Out of memory / the computer freezes | Close other apps, or cut the video into shorter parts. |
 | "GPU unavailable, using CPU" | Something else is using the GPU. That's fine; it just takes longer. |

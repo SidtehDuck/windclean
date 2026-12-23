@@ -40,7 +40,7 @@ https://github.com/user-attachments/assets/e1c044b9-6d72-425c-bcc2-da6533e6a1fb
 
 ## What you need
 
-- A Windows 10/11 PC or a Mac (Linux works too)
+- A Windows 10/11 PC (x64, not ARM) or a Mac (Linux works too)
 - 8 GB of RAM (16 GB for long videos) and about 2 GB of free space
 - Internet for the one-time setup (about 1 GB download)
 
@@ -51,8 +51,9 @@ https://github.com/user-attachments/assets/e1c044b9-6d72-425c-bcc2-da6533e6a1fb
 2. In the unzipped folder:
    - **Windows:** double-click **`Install (Windows).bat`**. If Windows says "Windows protected your PC", click
      **More info** → **Run anyway**.
-   - **Mac:** right-click **`Install (Mac).command`** → **Open** → **Open**. (A plain double-click gets blocked the
-     first time, because the file isn't from the App Store.)
+   - **Mac:** double-click **`Install (Mac).command`**. It gets blocked the first time, because the file isn't from the
+     App Store. Open **System Settings → Privacy & Security**, scroll down, click **Open Anyway** and confirm. (On
+     macOS 14 and older, right-click the file → **Open** → **Open** also works.)
    - **Linux:** run `./install-linux.sh` in a terminal.
 3. Wait 5–15 minutes until it says **All set!**
 

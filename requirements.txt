@@ -1,5 +1,6 @@
 torch>=2.1
 numpy>=1.26
+numpy<2; sys_platform == 'darwin' and platform_machine == 'x86_64'  # the last torch for Intel Macs needs it
 scipy>=1.11
 soundfile>=0.12
 matplotlib>=3.8   # eval/plot tools only
