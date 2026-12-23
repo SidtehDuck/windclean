@@ -1,10 +1,11 @@
 """Demo videos for the add-on bikes: GoPro mic -> windclean [-> the real clean mic], 12 s each, labelled on screen.
 
-usage: bike_demos.py OUT_DIR [NAME [START_S]]   (one demo only, optionally from a chosen start)
+usage: GOPRO_DIR=/folder/with/the/videos bike_demos.py OUT_DIR [NAME [START_S]]   (one demo only, optionally from a chosen start)
 For bikes whose bank comes from the same ride (Aprilia, XPulse 210), the demo stretch +-10 s is taken out of the bank
 first, so windclean can't copy the real audio.
 Each video is re-encoded to stay under GitHub's 10 MB attachment limit.
 """
+import os
 import subprocess
 import sys
 import tempfile
@@ -20,7 +21,7 @@ from windclean import banks, cli, stitch  # noqa: E402
 from windclean.audio import SR  # noqa: E402
 from windclean.tracker import Tracker  # noqa: E402
 
-DRIVE = Path("/run/media/sidd/My Passport/GoPro Footage")
+DRIVE = Path(os.environ.get("GOPRO_DIR", "."))
 FONT = "/usr/share/fonts/noto/NotoSans-Bold.ttf"
 SEG = 12.0
 HOLD_OUT = 10.0
