@@ -21,6 +21,7 @@ sunset_offroad = Scrambler on trail only (Kailasagiri 351/352), looser sections 
           low revs off-road): the --offroad bank
 For the CLI every usable second is used (the eval keeps test spans out; the CLI doesn't need to).
 """
+import shutil
 from pathlib import Path
 
 import numpy as np
@@ -55,6 +56,7 @@ def build_bank(name, paths, log=print):
     """Label clean recordings (engine f0, salience, windiness) and store them as a named bank."""
     import json
     d = BANKS / name
+    new = not d.exists()
     d.mkdir(parents=True, exist_ok=True)
     items = []
     for i, src in enumerate(map(Path, paths)):
@@ -70,6 +72,12 @@ def build_bank(name, paths, log=print):
     (d / "bank.json").write_text(json.dumps(dict(name=name, recordings=items), indent=1))
     b = load_bank(name)
     log(f"bank {name}: {b.minutes():.1f} min rideable -> {d}")
+    if b.minutes() < 0.05:
+        if new:
+            shutil.rmtree(d)
+        raise SystemExit("No usable engine sound in these recordings (too windy, too quiet, or no engine), so this bank cannot be used.")
+    if b.minutes() < 2:
+        log("  That is little: expect audible repeats. 2 minutes or more of calm, varied riding work better.")
     return d
 
 

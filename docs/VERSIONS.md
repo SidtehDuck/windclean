@@ -1,6 +1,6 @@
-# windclean: how it got here (raw material for the website / docs)
+# windclean: how it got here
 
-Sid's verdicts are in quotes; the numbers come from the held-out evals in `runs/`.
+Verdicts by ear are in quotes; the numbers come from the held-out evals in `runs/`.
 
 ## Before the numbered versions
 - **Denoiser (U-Net)**: good on paper, but it sounded like muffled TV static.
@@ -42,7 +42,7 @@ What it showed (leave-one-out, the clip under test kept out of every bank):
   roughness from the GoPro accelerometer). On a rough clip it suggests `--offroad`.
 
 ## Side tool: avsync
-Recorded audio separately (phone, lav)? `bin/avsync AUDIO VIDEO... -o OUT [--mux]` writes one WAV per clip that
+Recorded audio separately (phone, lav)? `avsync AUDIO VIDEO... -o OUT [--mux]` writes one WAV per clip that
 starts on the clip's first frame, with the same length and clock drift removed: drop it on the DaVinci timeline at
 the clip start. 30 s clips find their spot in a 3-hour recording to within 0.1 ms.
 
